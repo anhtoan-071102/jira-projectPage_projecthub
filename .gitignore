@@ -22,6 +22,8 @@ dist/
 # Maven
 target/
 dist/
+docs
+
 
 # JetBrains IDE
 .idea/

@@ -7,7 +7,8 @@
     "@atlaskit/css-reset": "^6.6.2",
     "@forge/bridge": "5.16.1",
     "react": "^16",
-    "react-dom": "^16"
+    "react-dom": "^16",
+    "react-router-dom": "^6.22.3"
   },
   "scripts": {
     "start": "react-scripts start",
